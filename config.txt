@@ -27,3 +27,14 @@ Na mensagem que aparecer aperte N
 -- Para executar o projeto
 cd todo-angular
 ng serve --open
+
+-- Para restaurar o projeto clonado
+cd todo-angular
+npm install
+
+
+-- Para criar componentes (não poder estar executando o projeto)
+ng generate component components/todo-form --skip-tests
+ng generate component components/todo-list --skip-tests
+ng generate component components/todo-item --skip-tests
+ng generate service services/todo-store --skip-tests
